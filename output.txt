@@ -1,0 +1,40 @@
+
+Enter order of matrix: 3
+Enter matrix elements:
+8
+1
+6
+3
+5
+7
+4
+9
+2
+
+Entered Matrix:
+8       1       6
+3       5       7
+4       9       2
+
+It IS a Magic Square
+
+
+
+Enter order of matrix: 3
+Enter matrix elements:
+4
+4
+5
+7
+8
+9
+5
+7
+5
+
+Entered Matrix:
+4       4       5
+7       8       9
+5       7       5
+
+It is NOT a Magic Square
